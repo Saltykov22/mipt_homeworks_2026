@@ -1,5 +1,5 @@
 import pytest
-from check_path import check_path, check_size
+from final_project.checkers.check_path import check_path, check_size
 
 
 def test_check_path_existing_file(tmp_path):

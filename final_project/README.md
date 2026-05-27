@@ -20,6 +20,31 @@
 - возможность прервать генерацию ответа сочетанием Ctrl+C;
 - streaming response: ответ модели выводится постепенно во время генерации.
 
+## Запуск
+
+Команды нужно выполнять из корня репозитория:
+
+```bash
+python3 -m venv final_project/.venv
+source final_project/.venv/bin/activate
+python -m pip install -e final_project
+python -m final_project.main
+```
+
+По умолчанию приложение использует `http://localhost:11434/v1/`, модель `gemma3:270m` и API-ключ `ollama`. Эти значения можно переопределить через `config.yaml` в текущей директории запуска или через переменные окружения.
+
+Пример `config.yaml`:
+
+```yaml
+model: gemma3:270m
+base_url: http://localhost:11434/v1/
+api_key: ollama
+temperature: 0.7
+system_prompt: отвечай четко и понятно на русском.
+max_history_messages: 20
+max_history_chars: 1000
+```
+
 ## Переменные окружения
 
 | Переменная | Значение |

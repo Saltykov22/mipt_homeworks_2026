@@ -1,4 +1,4 @@
-from global_items import load_config
+from final_project.features.global_items import load_config
 
 
 def test_load_config_without_yaml_and_env(monkeypatch, tmp_path):

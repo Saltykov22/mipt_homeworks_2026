@@ -1,0 +1,33 @@
+[project]
+name = "gigavibemiptcode"
+version = "0.1.0"
+description = "Console AI assistant for OpenAI-compatible APIs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "PyYAML>=6.0.0",
+]
+
+[tool.setuptools]
+packages = [
+    "final_project",
+    "final_project.features",
+    "final_project.checkers",
+]
+
+[tool.setuptools.package-dir]
+final_project = "."
+"final_project.features" = "features"
+"final_project.checkers" = "checkers"
+
+[dependency-groups]
+test = [
+    "pytest>=8.0.0",
+]
+
+[tool.mypy]
+exclude = [
+    "^test/",
+]
