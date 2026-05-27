@@ -1,6 +1,6 @@
-from commands import get_chunk, exec_comands, ConfigError, CleanHist
+from final_project.features.commands import get_chunk, exec_comands, ConfigError, CleanHist
 import pytest
-import commands
+import final_project.features.commands as commands
 
 
 def test_get_chunk(tmp_path):

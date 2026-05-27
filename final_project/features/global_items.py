@@ -108,21 +108,9 @@ def load_config(path: str = 'config.yaml') -> Config:
     return config
 
 
-class GetConfig:
-    _config = load_config()
+configs = load_config()
 
-    def get_config(self) -> Config:
-        return self._config
-
-
-configs = GetConfig().get_config()
-
-
-class GetClient:
-    _client = OpenAI(
+client = OpenAI(
         base_url=configs.base_url,
         api_key=configs.api_key,
     )
-
-    def get_client(self) -> OpenAI:
-        return self._client

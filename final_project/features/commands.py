@@ -1,11 +1,8 @@
-from check_path import check_path
-from global_items import GetConfig, GetClient
+from final_project.checkers.check_path import check_path
+from final_project.features.global_items import configs, client
 from openai.types.chat import ChatCompletionMessageParam
 from collections.abc import Generator
 import os
-
-configs = GetConfig().get_config()
-client = GetClient().get_client()
 
 
 class ConfigError(Exception):

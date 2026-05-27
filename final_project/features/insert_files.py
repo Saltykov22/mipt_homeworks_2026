@@ -1,4 +1,4 @@
-from check_path import check_path, check_size
+from final_project.checkers.check_path import check_path, check_size
 
 
 def validate_file_size(path: str) -> None:
